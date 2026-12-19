@@ -1,0 +1,7 @@
+# File sementara
+*.log
+.DS_Store
+Thumbs.db
+
+# File informasi PHP
+info.php
